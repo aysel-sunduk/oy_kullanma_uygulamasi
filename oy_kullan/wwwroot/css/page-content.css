@@ -1,0 +1,95 @@
+﻿/* This file is ONLY for inner page content. It avoids affecting the layout, background, and top menu. */
+
+.centered-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 90vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.centered-box {
+    width: 100%;
+    max-width: 900px;
+    background-color: white; /* Keeps background inside box white */
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+    .centered-box button {
+        width: 100%;
+        padding: 12px;
+        background-color: #3cb371; /* orta yeşil */
+        color: #fff;
+        border: none;
+        border-radius: 8px;
+        font-size: 18px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+    }
+
+    /* Optional: for consistent spacing */
+    .centered-box h2 {
+        margin-bottom: 20px;
+    }
+
+
+
+    .centered-box label {
+        display: block;
+        margin-bottom: 8px;
+        font-weight: bold;
+        color: #333;
+    }
+
+    .centered-box input {
+        width: 100%;
+        padding: 10px 12px;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        font-size: 16px;
+        transition: border-color 0.3s;
+    }
+
+        .centered-box input:focus {
+            border-color: #66bb6a; /* açık yeşil ton */
+            outline: none;
+        }
+
+    .centered-box table {
+        border-collapse: collapse;
+        width: 100%;
+    }
+
+    .centered-box th, td {
+        padding: 8px;
+        text-align: left;
+        border-bottom: 1px solid #ddd;
+    }
+
+    .centered-box tr:hover {
+        background-color: coral;
+    }
+
+    .centered-box textarea {
+        width: 100%;
+        height: 150px;
+        padding: 12px 20px;
+        box-sizing: border-box;
+        border: 2px solid #ccc;
+        border-radius: 4px;
+        background-color: #f8f8f8;
+        font-size: 16px;
+        resize: none;
+    }
+
+    .centered-box select{
+        width: 100%;
+        padding: 10px 12px;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        font-size: 16px;
+        transition: border-color 0.3s;
+    }

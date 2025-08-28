@@ -1,0 +1,89 @@
+﻿.giris {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 90vh;
+   
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+    .giris .content {
+        background-color: #ffffff;
+        padding: 40px 30px;
+        border-radius: 15px;
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+        width: 100%;
+        max-width: 400px;
+    }
+
+    .giris h1 {
+        text-align: center;
+        color: #1e5f3f; /* koyu seagreen tonu */
+        margin-bottom: 30px;
+    }
+
+.input-grup {
+    margin-bottom: 20px;
+}
+
+    .input-grup label {
+        display: block;
+        margin-bottom: 8px;
+        font-weight: bold;
+        color: #333;
+    }
+
+    .input-grup input {
+        width: 100%;
+        padding: 10px 12px;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        font-size: 16px;
+        transition: border-color 0.3s;
+    }
+
+        .input-grup input:focus {
+            border-color: #66bb6a; /* açık yeşil ton */
+            outline: none;
+        }
+
+.btn-giris {
+    width: 100%;
+    padding: 12px;
+    background-color: #3cb371; /* orta yeşil */
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+    .btn-giris:hover {
+        background-color: #1e5f3f; /* koyu yeşil */
+    }
+
+.sifremi-unuttum {
+    margin-top: 15px;
+    text-align: center;
+}
+
+    .sifremi-unuttum a {
+        color: #2e7d5b; /* seagreen uyumlu link */
+        text-decoration: none;
+        font-size: 14px;
+    }
+
+        .sifremi-unuttum a:hover {
+            text-decoration: underline;
+        }
+
+.alert {
+    margin-bottom: 20px;
+    text-align: center;
+    padding: 10px;
+    border-radius: 5px;
+    background-color: #fbe9e7;
+    color: #c62828;
+}

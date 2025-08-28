@@ -1,0 +1,73 @@
+﻿@model IEnumerable<oy_kullan.Models.Adaylar>
+
+@{
+    ViewData["Title"] = "Oy Kullanma Sayfası";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<link rel="stylesheet" href="~/css/oyver.css" />
+<div class="centered-container">
+    <div class="centered-box">
+
+        <form method="post" asp-action="OyVer">
+            <h2>Oy Kullanma</h2>
+            <div>
+                <h3>Adaylar</h3>
+                <ul class="aday-listesi">
+                    @foreach (var aday in Model)
+                    {
+                        <li class="aday-karti">
+                            <img src="@aday.FotoUrl" alt="@aday.Kullanici.AdSoyad" />
+                            <div class="aday-detay">
+                                <strong>@aday.Kullanici.AdSoyad</strong>
+                                <p class="aday-bildiri">@aday.Bildiri</p>
+                                <button type="submit" name="adayId" value="@aday.AdayId">Oy Ver</button>
+                            </div>
+                        </li>
+                    }
+                    <li class="aday-karti">
+                        <div class="aday-detay">
+                            <strong>Boş Oy</strong>
+                            <button type="submit" name="adayId" value="0">Boş Oy Ver</button>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </form>
+
+    </div>
+</div>
+
+@section Scripts {
+    <script src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+    <script>
+        @if (TempData["SuccessMessage"] != null)
+        {
+            <text>
+                    Toastify({
+                        text: "@Html.Raw(TempData["SuccessMessage"])",
+                        duration: 3000,
+                        close: true,
+                        gravity: "top",
+                        position: "right",
+                        backgroundColor: "linear-gradient(to right, #00b09b, #96c93d)",
+                    }).showToast();
+            </text>
+        }
+
+        @if (TempData["ErrorMessage"] != null)
+        {
+            <text>
+                    Toastify({
+                        text: "@Html.Raw(TempData["ErrorMessage"])",
+                        duration: 3000,
+                        close: true,
+                        gravity: "top",
+                        position: "right",
+                        backgroundColor: "linear-gradient(to right, #ff5f6d, #ffc371)",
+                    }).showToast();
+            </text>
+        }
+    </script>
+}
+

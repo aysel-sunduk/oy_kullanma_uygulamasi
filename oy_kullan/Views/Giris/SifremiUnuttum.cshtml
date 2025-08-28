@@ -1,0 +1,61 @@
+﻿@{
+	ViewData["Title"] = "Hakkımızda";
+	Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<link rel="stylesheet" href="~/css/page-content.css" />
+<div class="centered-container">
+	<div class="centered-box">
+		<div class="forgot-password-container">
+
+			<h2>Şifremi Unuttum</h2>
+
+			<a href="@Url.Action("Index", "Giris")" class="btn btn-outline-success" title="Geri Dön">
+				<i class="fas fa-arrow-left"></i>
+			</a>
+
+
+			<form asp-action="SifremiUnuttum" method="post">
+				<label for="eposta">E-posta Adresiniz:</label>
+				<input type="email" name="eposta" id="eposta" required />
+				<button type="submit">Gönder</button>
+			</form>
+
+
+
+		</div>
+	</div>
+</div>
+
+@section Scripts {
+	<script src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+	<script>
+		@if (TempData["SuccessMessage"] != null)
+		{
+			<text>
+								Toastify({
+									text:"@Html.Raw(TempData["SuccessMessage"])",
+									duration: 3000,
+									close: true,
+									gravity: "top", // Mesajın nerede çıkacağını ayarlayabilirsin
+									position: "right",
+									backgroundColor: "linear-gradient(to right, #00b09b, #96c93d)",
+								}).showToast();
+			</text>
+		}
+
+		@if (TempData["ErrorMessage"] != null)
+		{
+			<text>
+								Toastify({
+									text: "@Html.Raw(TempData["ErrorMessage"])",
+									duration: 3000,
+									close: true,
+									gravity: "top",
+									position: "right",
+									backgroundColor: "linear-gradient(to right, #ff5f6d, #ffc371)",
+								}).showToast();
+			</text>
+		}
+	</script>
+}

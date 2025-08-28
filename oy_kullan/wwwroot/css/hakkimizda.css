@@ -1,0 +1,33 @@
+﻿/* Sayfa arka planı */
+body {
+    margin: 0;
+    padding: 0;
+    background-image: url('/images/egitim.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: antiquewhite;
+}
+
+/* İçeriği ortalamak için wrapper */
+.content-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start; /* Ortalamayı yukarı çek */
+    min-height: calc(100vh - 100px);
+    text-align: center;
+    padding: 20px 20px 40px 20px; /* Üstten boşluk artırıldı */
+}
+
+
+
+
+/* Paragraflar */
+p {
+    font-size: 20px;
+    max-width: 600px;
+    color: antiquewhite;
+    margin-bottom: 10px;
+}

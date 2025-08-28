@@ -1,0 +1,43 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+	  
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Content Remove="wwwroot\images\0fe21fb9-e83b-4c6b-a2e2-df0b58eb2281.jpg" />
+    <Content Remove="wwwroot\images\506f94e4-35a5-4799-8a0e-9fc103662de0.png" />
+    <Content Remove="wwwroot\images\6e84b05c-22df-4b1f-8536-93995ca581ec.jpg" />
+    <Content Remove="wwwroot\images\84bbb9e7-9765-4297-be1c-96dfaa58b483.jpg" />
+    <Content Remove="wwwroot\images\95edb492-2f94-4db3-844b-c2e57028ccf6.jpeg" />
+    <Content Remove="wwwroot\images\ba1c0e0e-a013-4fa7-bcab-2d75286a2362.jpg" />
+    <Content Remove="wwwroot\images\cb71d2df-f4ab-459a-b0ca-72724486dbf0.png" />
+    <Content Remove="wwwroot\images\cf037fde-7085-4949-be21-bcf3cfae4439.jpg" />
+    <Content Remove="wwwroot\images\df838dbb-77b8-4116-a6d9-ce7be58b7b56.jpg" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Aspire.Npgsql.EntityFrameworkCore.PostgreSQL" Version="9.2.1" />
+    <PackageReference Include="CoreWCF.Http" Version="1.7.0" />
+    <PackageReference Include="CoreWCF.Primitives" Version="1.7.0" />
+    <PackageReference Include="MailKit" Version="4.12.0" />
+    <PackageReference Include="Microsoft.AspNetCore.Identity.EntityFrameworkCore" Version="8.0.4" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="9.0.4" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="9.0.4">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="9.0.4">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="Npgsql.EntityFrameworkCore.PostgreSQL" Version="9.0.4" />
+    <PackageReference Include="SoapCore" Version="1.2.1.8" />
+    <PackageReference Include="System.Net.Http" Version="4.3.4" />
+    <PackageReference Include="System.Threading.Tasks" Version="4.3.0" />
+  </ItemGroup>
+
+</Project>

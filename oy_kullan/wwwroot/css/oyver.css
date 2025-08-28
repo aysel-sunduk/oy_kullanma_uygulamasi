@@ -1,0 +1,86 @@
+﻿.centered-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 90vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    opacity: 1;
+}
+
+.centered-box {
+    width: 100%;
+    max-width: 900px;
+    background-color: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+    .centered-box h2, .centered-box h3 {
+        margin-bottom: 20px;
+    }
+
+/* Aday listesi */
+.aday-listesi {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 24px;
+}
+
+.aday-karti {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 220px;
+    padding: 16px;
+    background-color: #fafafa;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+    .aday-karti img {
+        width: 120px;
+        height: 120px;
+        object-fit: cover;
+        border-radius: 50%;
+        margin-bottom: 12px;
+    }
+
+.aday-detay {
+    text-align: center;
+}
+
+    .aday-detay strong {
+        display: block;
+        margin-bottom: 6px;
+        font-size: 18px;
+        color: #333;
+    }
+
+.aday-bildiri {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 12px;
+}
+
+.aday-karti button {
+    width: 100%;
+    padding: 10px;
+    background-color: #3cb371;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+    .aday-karti button:hover {
+        background-color: #2e9e60;
+    }

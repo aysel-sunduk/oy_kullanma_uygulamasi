@@ -1,0 +1,49 @@
+﻿@{
+	Layout = "_Layout";
+	var oylar = ViewBag.Oylar as IEnumerable<dynamic>;
+}
+<link rel="stylesheet" href="~/css/page-content.css" />
+
+<div class="centered-container">
+	<div class="centered-box">
+		<h2>Oy Sonuçları</h2>
+
+		<!-- Geri Dönme Butonu -->
+		<a href="@Url.Action("Index", "Admin")" class="btn btn-outline-success" title="Geri Dön">
+			<i class="fas fa-arrow-left"></i>
+		</a>
+
+		<p><strong>Toplam Öğrenci:</strong> @ViewBag.ToplamOgrenci</p>
+		<p><strong>Oy Kullanan Sayısı:</strong> @ViewBag.ToplamOy</p>
+		<p><strong>Katılım Oranı:</strong> @ViewBag.KatilimOrani.ToString("F2")%</p>
+
+		<table class="table table-striped mt-3">
+			<thead>
+				<tr>
+					<th>Aday</th>
+					<th>Oy Sayısı</th>
+					<th>Fotoğraf</th>
+				</tr>
+			</thead>
+			<tbody>
+				@foreach (var a in oylar)
+				{
+					<tr>
+						<td>@a.AdayAd</td>
+						<td>@a.OySayisi</td>
+						<td><img src="@a.Foto" width="80" /></td>
+					</tr>
+				}
+			</tbody>
+		</table>
+
+		<!-- Power BI Embed (Opsiyonel) -->
+		<h4>Grafiksel Rapor</h4>
+		<iframe title="bbb" width="800" height="541.25" src="https://app.powerbi.com/reportEmbed?reportId=452c8acd-1325-4c71-b0f2-3eaf926b53e1&autoAuth=true&ctid=e21375a3-27e8-43e1-9c27-82155d13eb80" frameborder="0" allowFullScreen="true"></iframe>
+	</div>
+</div>
+
+
+
+
+

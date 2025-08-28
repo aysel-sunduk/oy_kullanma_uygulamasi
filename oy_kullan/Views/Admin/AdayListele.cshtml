@@ -1,0 +1,38 @@
+﻿@model List<oy_kullan.Models.Adaylar>
+
+@{
+    Layout = "_Layout";
+}
+<link rel="stylesheet" href="~/css/page-content.css" />
+<div class="centered-container">
+    <div class="centered-box">
+<h2>Mevcut Adaylar</h2>
+
+<!-- Geri Dönme Butonu -->
+<a href="@Url.Action("Index", "Admin")" class="btn btn-outline-success" title="Geri Dön">
+    <i class="fas fa-arrow-left"></i>
+</a>
+
+<table class="table table-bordered mt-3">
+    <thead>
+        <tr>
+            <th>Ad Soyad</th>
+            <th>Bildiri</th>
+            <th>Fotoğraf</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var a in Model)
+        {
+            <tr>
+                <td>@a.Kullanici.AdSoyad</td>
+                <td>@a.Bildiri</td>
+                <td>
+                    <img src="@a.FotoUrl" width="80" />
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+    </div>
+</div>

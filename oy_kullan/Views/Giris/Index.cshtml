@@ -1,0 +1,38 @@
+﻿@{
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+<link rel="stylesheet" href="~/css/giris.css" />
+
+<!-- Giriş Sayfası Başlangıç -->
+<section class="giris">
+    <div class="content">
+        <h1>Hoş Geldiniz</h1>
+        @if (ViewBag.Error != null)
+        {
+            <div class="alert alert-danger">@ViewBag.Error</div>
+        }
+
+        <!-- Giriş Formu -->
+        <form asp-action="Login" asp-controller="Giris" method="POST">
+            <div class="input-grup">
+                <label for="eposta">E-posta Adresi</label>
+                <input type="email" id="eposta" name="eposta" required placeholder="E-posta adresinizi girin">
+            </div>
+
+            <div class="input-grup">
+                <label for="parola">Şifre</label>
+                <input type="password" id="parola" name="parola" required placeholder="Şifrenizi girin">
+            </div>
+
+            <button type="submit" class="btn-giris">Giriş Yap</button>
+
+
+            <!-- Şifremi Unuttum Bağlantısı -->
+            <p class="sifremi-unuttum">
+                <a href="@Url.Action("SifremiUnuttum", "Giris")">Şifremi Unuttum?</a>
+            </p>
+        </form>
+    </div>
+</section>
+<!-- Giriş Sayfası Bitişi -->
+

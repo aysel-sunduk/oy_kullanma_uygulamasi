@@ -1,0 +1,461 @@
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\appsettings.Development.json
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\appsettings.json
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\oy_kullan.staticwebassets.runtime.json
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\oy_kullan.staticwebassets.endpoints.json
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\oy_kullan.exe
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\oy_kullan.deps.json
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\oy_kullan.runtimeconfig.json
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\oy_kullan.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\oy_kullan.pdb
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\Aspire.Npgsql.EntityFrameworkCore.PostgreSQL.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\BouncyCastle.Cryptography.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\CoreWCF.Http.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\CoreWCF.Primitives.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\Humanizer.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\MailKit.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.Internal.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\Microsoft.Build.Locator.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Binder.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\Microsoft.Extensions.Diagnostics.Abstractions.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\Microsoft.Extensions.Diagnostics.HealthChecks.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\Microsoft.Extensions.Diagnostics.HealthChecks.Abstractions.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\Microsoft.Extensions.Diagnostics.HealthChecks.EntityFrameworkCore.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\Microsoft.Extensions.Hosting.Abstractions.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\Microsoft.Extensions.Identity.Core.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\Microsoft.Extensions.Identity.Stores.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\Microsoft.Extensions.Logging.Configuration.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\Microsoft.Extensions.Logging.Console.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\Microsoft.Extensions.Logging.Debug.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\Microsoft.Extensions.ObjectPool.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.WsFederation.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.Saml.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\Microsoft.IdentityModel.Xml.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\MimeKit.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\Mono.TextTemplating.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\Npgsql.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\Npgsql.DependencyInjection.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\Npgsql.EntityFrameworkCore.PostgreSQL.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\Npgsql.OpenTelemetry.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\OpenTelemetry.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\OpenTelemetry.Api.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\OpenTelemetry.Api.ProviderBuilderExtensions.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\OpenTelemetry.Extensions.Hosting.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\SoapCore.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\System.CodeDom.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\System.Composition.Convention.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\System.Composition.Hosting.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\System.Composition.Runtime.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\System.Composition.TypedParts.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\System.DirectoryServices.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\System.DirectoryServices.Protocols.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\System.IO.Pipelines.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\System.Net.WebSockets.WebSocketProtocol.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\System.Security.Cryptography.Xml.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\System.ServiceModel.Http.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\System.ServiceModel.Duplex.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\System.ServiceModel.Primitives.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\System.ServiceModel.Security.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\System.ServiceModel.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\System.Text.Json.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\System.Web.Services.Description.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\cs\System.ServiceModel.Http.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\de\System.ServiceModel.Http.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\es\System.ServiceModel.Http.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\fr\System.ServiceModel.Http.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\it\System.ServiceModel.Http.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\ja\System.ServiceModel.Http.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\ko\System.ServiceModel.Http.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\pl\System.ServiceModel.Http.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\pt-BR\System.ServiceModel.Http.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\ru\System.ServiceModel.Http.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\tr\System.ServiceModel.Http.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\zh-Hans\System.ServiceModel.Http.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\zh-Hant\System.ServiceModel.Http.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\cs\System.ServiceModel.Primitives.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\de\System.ServiceModel.Primitives.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\es\System.ServiceModel.Primitives.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\fr\System.ServiceModel.Primitives.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\it\System.ServiceModel.Primitives.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\ja\System.ServiceModel.Primitives.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\ko\System.ServiceModel.Primitives.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\pl\System.ServiceModel.Primitives.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\pt-BR\System.ServiceModel.Primitives.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\ru\System.ServiceModel.Primitives.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\tr\System.ServiceModel.Primitives.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\zh-Hans\System.ServiceModel.Primitives.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\zh-Hant\System.ServiceModel.Primitives.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\cs\System.Web.Services.Description.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\de\System.Web.Services.Description.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\es\System.Web.Services.Description.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\fr\System.Web.Services.Description.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\it\System.Web.Services.Description.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\ja\System.Web.Services.Description.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\ko\System.Web.Services.Description.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\pl\System.Web.Services.Description.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\pt-BR\System.Web.Services.Description.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\ru\System.Web.Services.Description.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\tr\System.Web.Services.Description.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\zh-Hans\System.Web.Services.Description.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\zh-Hant\System.Web.Services.Description.resources.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.DirectoryServices.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\runtimes\linux\lib\net8.0\System.DirectoryServices.Protocols.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\runtimes\osx\lib\net8.0\System.DirectoryServices.Protocols.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.DirectoryServices.Protocols.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\obj\Debug\net8.0\oy_kullan.csproj.AssemblyReference.cache
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\obj\Debug\net8.0\oy_kullan.GeneratedMSBuildEditorConfig.editorconfig
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\obj\Debug\net8.0\oy_kullan.AssemblyInfoInputs.cache
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\obj\Debug\net8.0\oy_kullan.AssemblyInfo.cs
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\obj\Debug\net8.0\oy_kullan.csproj.CoreCompileInputs.cache
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\obj\Debug\net8.0\oy_kullan.MvcApplicationPartsAssemblyInfo.cs
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\obj\Debug\net8.0\oy_kullan.MvcApplicationPartsAssemblyInfo.cache
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\obj\Debug\net8.0\oy_kullan.RazorAssemblyInfo.cache
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\obj\Debug\net8.0\oy_kullan.RazorAssemblyInfo.cs
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\obj\Debug\net8.0\scopedcss\bundle\oy_kullan.styles.css
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\obj\Debug\net8.0\scopedcss\projectbundle\oy_kullan.bundle.scp.css
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\obj\Debug\net8.0\staticwebassets.build.json
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\obj\Debug\net8.0\staticwebassets.development.json
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\obj\Debug\net8.0\staticwebassets\msbuild.oy_kullan.Microsoft.AspNetCore.StaticWebAssets.props
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\obj\Debug\net8.0\staticwebassets\msbuild.oy_kullan.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\obj\Debug\net8.0\staticwebassets\msbuild.build.oy_kullan.props
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.oy_kullan.props
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.oy_kullan.props
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\obj\Debug\net8.0\staticwebassets.pack.json
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\obj\Debug\net8.0\oy_kullan.csproj.Up2Date
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\obj\Debug\net8.0\oy_kullan.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\obj\Debug\net8.0\refint\oy_kullan.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\obj\Debug\net8.0\oy_kullan.pdb
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\obj\Debug\net8.0\oy_kullan.genruntimeconfig.cache
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\obj\Debug\net8.0\ref\oy_kullan.dll
+D:\yaz_pro_yonetim\oy_kullan\oy_kullan\oy_kullan\obj\Debug\net8.0\oy_kullan.sourcelink.json
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\appsettings.json
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\oy_kullan.staticwebassets.runtime.json
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\oy_kullan.staticwebassets.endpoints.json
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\oy_kullan.exe
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\oy_kullan.deps.json
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\oy_kullan.runtimeconfig.json
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\oy_kullan.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\oy_kullan.pdb
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\Aspire.Npgsql.EntityFrameworkCore.PostgreSQL.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\BouncyCastle.Cryptography.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\CoreWCF.Http.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\CoreWCF.Primitives.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\Humanizer.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\MailKit.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.Internal.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\Microsoft.Build.Locator.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Binder.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\Microsoft.Extensions.Diagnostics.Abstractions.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\Microsoft.Extensions.Diagnostics.HealthChecks.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\Microsoft.Extensions.Diagnostics.HealthChecks.Abstractions.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\Microsoft.Extensions.Diagnostics.HealthChecks.EntityFrameworkCore.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\Microsoft.Extensions.Hosting.Abstractions.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\Microsoft.Extensions.Identity.Core.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\Microsoft.Extensions.Identity.Stores.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\Microsoft.Extensions.Logging.Configuration.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\Microsoft.Extensions.Logging.Console.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\Microsoft.Extensions.Logging.Debug.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\Microsoft.Extensions.ObjectPool.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.WsFederation.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.Saml.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\Microsoft.IdentityModel.Xml.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\MimeKit.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\Mono.TextTemplating.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\Npgsql.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\Npgsql.DependencyInjection.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\Npgsql.EntityFrameworkCore.PostgreSQL.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\Npgsql.OpenTelemetry.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\OpenTelemetry.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\OpenTelemetry.Api.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\OpenTelemetry.Api.ProviderBuilderExtensions.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\OpenTelemetry.Extensions.Hosting.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\SoapCore.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\System.CodeDom.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\System.Composition.Convention.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\System.Composition.Hosting.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\System.Composition.Runtime.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\System.Composition.TypedParts.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\System.DirectoryServices.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\System.DirectoryServices.Protocols.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\System.IO.Pipelines.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\System.Net.WebSockets.WebSocketProtocol.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\System.Security.Cryptography.Xml.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\System.ServiceModel.Http.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\System.ServiceModel.Duplex.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\System.ServiceModel.Primitives.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\System.ServiceModel.Security.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\System.ServiceModel.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\System.Text.Json.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\System.Web.Services.Description.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\cs\System.ServiceModel.Http.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\de\System.ServiceModel.Http.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\es\System.ServiceModel.Http.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\fr\System.ServiceModel.Http.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\it\System.ServiceModel.Http.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\ja\System.ServiceModel.Http.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\ko\System.ServiceModel.Http.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\pl\System.ServiceModel.Http.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\pt-BR\System.ServiceModel.Http.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\ru\System.ServiceModel.Http.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\tr\System.ServiceModel.Http.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\zh-Hans\System.ServiceModel.Http.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\zh-Hant\System.ServiceModel.Http.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\cs\System.ServiceModel.Primitives.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\de\System.ServiceModel.Primitives.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\es\System.ServiceModel.Primitives.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\fr\System.ServiceModel.Primitives.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\it\System.ServiceModel.Primitives.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\ja\System.ServiceModel.Primitives.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\ko\System.ServiceModel.Primitives.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\pl\System.ServiceModel.Primitives.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\pt-BR\System.ServiceModel.Primitives.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\ru\System.ServiceModel.Primitives.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\tr\System.ServiceModel.Primitives.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\zh-Hans\System.ServiceModel.Primitives.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\zh-Hant\System.ServiceModel.Primitives.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\cs\System.Web.Services.Description.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\de\System.Web.Services.Description.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\es\System.Web.Services.Description.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\fr\System.Web.Services.Description.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\it\System.Web.Services.Description.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\ja\System.Web.Services.Description.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\ko\System.Web.Services.Description.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\pl\System.Web.Services.Description.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\pt-BR\System.Web.Services.Description.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\ru\System.Web.Services.Description.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\tr\System.Web.Services.Description.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\zh-Hans\System.Web.Services.Description.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\zh-Hant\System.Web.Services.Description.resources.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.DirectoryServices.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\runtimes\linux\lib\net8.0\System.DirectoryServices.Protocols.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\runtimes\osx\lib\net8.0\System.DirectoryServices.Protocols.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.DirectoryServices.Protocols.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\obj\Debug\net8.0\oy_kullan.csproj.AssemblyReference.cache
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\obj\Debug\net8.0\oy_kullan.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\obj\Debug\net8.0\oy_kullan.AssemblyInfoInputs.cache
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\obj\Debug\net8.0\oy_kullan.AssemblyInfo.cs
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\obj\Debug\net8.0\oy_kullan.csproj.CoreCompileInputs.cache
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\obj\Debug\net8.0\oy_kullan.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\obj\Debug\net8.0\oy_kullan.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\obj\Debug\net8.0\oy_kullan.RazorAssemblyInfo.cache
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\obj\Debug\net8.0\oy_kullan.RazorAssemblyInfo.cs
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\obj\Debug\net8.0\scopedcss\bundle\oy_kullan.styles.css
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\obj\Debug\net8.0\scopedcss\projectbundle\oy_kullan.bundle.scp.css
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\obj\Debug\net8.0\staticwebassets\msbuild.oy_kullan.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\obj\Debug\net8.0\staticwebassets\msbuild.oy_kullan.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\obj\Debug\net8.0\staticwebassets\msbuild.build.oy_kullan.props
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.oy_kullan.props
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.oy_kullan.props
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\obj\Debug\net8.0\oy_kullan.csproj.Up2Date
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\obj\Debug\net8.0\oy_kullan.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\obj\Debug\net8.0\refint\oy_kullan.dll
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\obj\Debug\net8.0\oy_kullan.pdb
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\obj\Debug\net8.0\oy_kullan.genruntimeconfig.cache
+C:\Users\ACER\Desktop\ATES OY UYGULAMA\proje_yonetimi-master\oy_kullan\obj\Debug\net8.0\ref\oy_kullan.dll

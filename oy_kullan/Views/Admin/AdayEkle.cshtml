@@ -1,0 +1,54 @@
+﻿@{
+    ViewData["Title"] = "Aday Ekle";
+}
+
+<link rel="stylesheet" href="~/css/page-content.css" />
+<div class="centered-container">
+    <div class="centered-box">
+        <h2>Aday Ekle</h2>
+
+        <a href="@Url.Action("Index", "Admin")" class="btn btn-outline-success" title="Geri Dön">
+            <i class="fas fa-arrow-left"></i>
+        </a>
+
+
+        <form method="post" enctype="multipart/form-data">
+            <div class="form-group">
+                <label for="KullaniciId">Kullanıcı Seçin</label>
+                <select id="KullaniciId" name="KullaniciId" class="form-control" required>
+                    <option value="">-- Kullanıcı Seçin --</option>
+                    @foreach (var kullanici in ViewBag.TumKullanicilar)
+                    {
+                        // Eğer bu kullanıcı Adaylar listesinde yoksa, seçilsin
+                        if (kullanici.KullaniciId != 0 && !ViewBag.Adaylar.Contains(kullanici.KullaniciId))
+                        {
+                            <option value="@kullanici.KullaniciId">@kullanici.AdSoyad</option>
+                        }
+                    }
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="Bildiri">Aday Bildirisi</label>
+                <textarea id="Bildiri" name="Bildiri" class="form-control" maxlength="1000" required></textarea>
+                <small id="charCount" class="form-text text-muted">0 / 1000 karakter</small>
+            </div>
+
+            <script>
+                const textarea = document.getElementById("Bildiri");
+                const charCount = document.getElementById("charCount");
+
+                textarea.addEventListener("input", function () {
+                    charCount.textContent = `${this.value.length} / 1000 karakter`;
+                });
+            </script>
+
+            <div class="form-group">
+                <label for="Foto">Aday Fotoğrafı Seçin</label>
+                <input type="file" id="Foto" name="Foto" class="form-control" accept=".jpg,.jpeg,.png,.gif" required />
+            </div>
+
+            <button type="submit" class="btn btn-primary">Adayı Ekle</button>
+        </form>
+    </div>
+</div>

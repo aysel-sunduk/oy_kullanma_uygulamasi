@@ -1,0 +1,143 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ACER\\Desktop\\ATES OY UYGULAMA\\proje_yonetimi-master\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{41A5DDFA-32F0-4FE1-B680-07B906A69EC5}|oy_kullan\\oy_kullan.csproj|c:\\users\\acer\\desktop\\ates oy uygulama\\proje_yonetimi-master\\oy_kullan\\views\\giris\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{41A5DDFA-32F0-4FE1-B680-07B906A69EC5}|oy_kullan\\oy_kullan.csproj|solutionrelative:oy_kullan\\views\\giris\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41A5DDFA-32F0-4FE1-B680-07B906A69EC5}|oy_kullan\\oy_kullan.csproj|c:\\users\\acer\\desktop\\ates oy uygulama\\proje_yonetimi-master\\oy_kullan\\views\\admin\\kullaniciekle.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{41A5DDFA-32F0-4FE1-B680-07B906A69EC5}|oy_kullan\\oy_kullan.csproj|solutionrelative:oy_kullan\\views\\admin\\kullaniciekle.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41A5DDFA-32F0-4FE1-B680-07B906A69EC5}|oy_kullan\\oy_kullan.csproj|c:\\users\\acer\\desktop\\ates oy uygulama\\proje_yonetimi-master\\oy_kullan\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41A5DDFA-32F0-4FE1-B680-07B906A69EC5}|oy_kullan\\oy_kullan.csproj|solutionrelative:oy_kullan\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41A5DDFA-32F0-4FE1-B680-07B906A69EC5}|oy_kullan\\oy_kullan.csproj|c:\\users\\acer\\desktop\\ates oy uygulama\\proje_yonetimi-master\\oy_kullan\\controllers\\giriscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41A5DDFA-32F0-4FE1-B680-07B906A69EC5}|oy_kullan\\oy_kullan.csproj|solutionrelative:oy_kullan\\controllers\\giriscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41A5DDFA-32F0-4FE1-B680-07B906A69EC5}|oy_kullan\\oy_kullan.csproj|c:\\users\\acer\\desktop\\ates oy uygulama\\proje_yonetimi-master\\oy_kullan\\views\\admin\\adayekle.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{41A5DDFA-32F0-4FE1-B680-07B906A69EC5}|oy_kullan\\oy_kullan.csproj|solutionrelative:oy_kullan\\views\\admin\\adayekle.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 229,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 1021,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{a80febb4-e7e0-4147-b476-21aaf2453969}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "KullaniciEkle.cshtml",
+              "DocumentMoniker": "C:\\Users\\ACER\\Desktop\\ATES OY UYGULAMA\\proje_yonetimi-master\\oy_kullan\\Views\\Admin\\KullaniciEkle.cshtml",
+              "RelativeDocumentMoniker": "oy_kullan\\Views\\Admin\\KullaniciEkle.cshtml",
+              "ToolTip": "C:\\Users\\ACER\\Desktop\\ATES OY UYGULAMA\\proje_yonetimi-master\\oy_kullan\\Views\\Admin\\KullaniciEkle.cshtml",
+              "RelativeToolTip": "oy_kullan\\Views\\Admin\\KullaniciEkle.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-29T16:48:17.515Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ACER\\Desktop\\ATES OY UYGULAMA\\proje_yonetimi-master\\oy_kullan\\Views\\Giris\\Index.cshtml",
+              "RelativeDocumentMoniker": "oy_kullan\\Views\\Giris\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ACER\\Desktop\\ATES OY UYGULAMA\\proje_yonetimi-master\\oy_kullan\\Views\\Giris\\Index.cshtml",
+              "RelativeToolTip": "oy_kullan\\Views\\Giris\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-29T16:48:09.494Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GirisController.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\Desktop\\ATES OY UYGULAMA\\proje_yonetimi-master\\oy_kullan\\Controllers\\GirisController.cs",
+              "RelativeDocumentMoniker": "oy_kullan\\Controllers\\GirisController.cs",
+              "ToolTip": "C:\\Users\\ACER\\Desktop\\ATES OY UYGULAMA\\proje_yonetimi-master\\oy_kullan\\Controllers\\GirisController.cs",
+              "RelativeToolTip": "oy_kullan\\Controllers\\GirisController.cs",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAAACkAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-29T16:47:56.689Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AdayEkle.cshtml",
+              "DocumentMoniker": "C:\\Users\\ACER\\Desktop\\ATES OY UYGULAMA\\proje_yonetimi-master\\oy_kullan\\Views\\Admin\\AdayEkle.cshtml",
+              "RelativeDocumentMoniker": "oy_kullan\\Views\\Admin\\AdayEkle.cshtml",
+              "ToolTip": "C:\\Users\\ACER\\Desktop\\ATES OY UYGULAMA\\proje_yonetimi-master\\oy_kullan\\Views\\Admin\\AdayEkle.cshtml",
+              "RelativeToolTip": "oy_kullan\\Views\\Admin\\AdayEkle.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAowBEAAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-29T16:32:38.497Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\Desktop\\ATES OY UYGULAMA\\proje_yonetimi-master\\oy_kullan\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "oy_kullan\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\ACER\\Desktop\\ATES OY UYGULAMA\\proje_yonetimi-master\\oy_kullan\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "oy_kullan\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAM4AAAAAAAAAAAAAwN0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-29T16:32:29.974Z"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 135,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

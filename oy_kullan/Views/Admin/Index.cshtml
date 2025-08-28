@@ -1,0 +1,56 @@
+﻿@{
+    ViewData["Title"] = "Admin Paneli";
+}
+
+<h2>Admin Paneli</h2>
+<link rel="stylesheet" href="~/css/adminPanel.css" />
+<!-- Butonlar -->
+<div class="btn-group-vertical">
+    <a class="btn btn-primary mb-2" href="@Url.Action("KullaniciEkle", "Admin")">Kullanıcı Ekle</a>
+    <a class="btn btn-primary mb-2" href="@Url.Action("AdayEkle", "Admin")">Aday Ekle</a>
+    <a class="btn btn-primary mb-2" href="@Url.Action("AdayÇıkar", "Admin")">Aday Çıkar</a>
+    <a class="btn btn-primary mb-2" href="@Url.Action("AdayListele", "Admin")">Adayları Listele</a>
+    <a class="btn btn-primary mb-2" href="@Url.Action("OySonuclari", "Admin")">Oy Sonuçları</a>
+</div>
+
+<style>
+    .btn-group-vertical {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin-top: 40px;
+        gap: 16px; /* Butonlar arasına daha fazla boşluk ekledik */
+    }
+
+        .btn-group-vertical .btn {
+            width: 220px; /* biraz daha geniş */
+            padding: 14px 20px; /* biraz daha yüksek padding */
+            font-size: 18px;
+            font-weight: 600;
+            text-align: center;
+            text-decoration: none;
+            border-radius: 10px;
+            transition: background-color 0.3s ease, box-shadow 0.3s ease;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1); /* hafif gölge */
+        }
+
+            .btn-group-vertical .btn:hover {
+                opacity: 0.9;
+                box-shadow: 0 6px 12px rgba(0,0,0,0.2); /* hover da gölge artar */
+            }
+
+
+    .btn-primary {
+        background-color: cornflowerblue;
+        color: #fff;
+    }
+
+    .btn:hover {
+        opacity: 0.85;
+    }
+
+    .h2{
+        color: #111111
+    }
+
+</style>
